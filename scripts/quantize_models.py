@@ -60,18 +60,18 @@ def executable(value: str) -> str:
 
 
 def tool_version(llama_executable: str) -> str | None:
-    try:
-        result = subprocess.run(
-            [llama_executable, "version"],
-            check=True,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-        )
-    except (OSError, subprocess.CalledProcessError):
-        return None
-    return result.stdout.strip() or result.stderr.strip() or None
+    for flag in ("--version", "version"):
+        try:
+            result = subprocess.run(
+                [llama_executable, flag], check=True, capture_output=True,
+                text=True, encoding="utf-8", errors="replace", timeout=10,
+            )
+        except (OSError, subprocess.SubprocessError):
+            continue
+        value = result.stdout.strip() or result.stderr.strip()
+        if value:
+            return value
+    return None
 
 
 def parse_args() -> argparse.Namespace:
