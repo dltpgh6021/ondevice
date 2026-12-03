@@ -1,5 +1,9 @@
 # Quantized Agent Stability
 
+**이 브랜치의 실습은 [SecondChance로 Qwen3 양자화 전후의 오류 회복 비교하기](secondchance_pilot/README.md)에서 시작하세요.** Qwen3-4B FP16 파일럿부터 실행하고 같은 사례에서 Q8·Q4와 비교합니다.
+
+## 이전 h3 실험
+
 **팀 GPU 실험은 [Granite·Qwen h3 정밀도 비교 가이드](TEAM_H3_PRECISION.md)에서 시작한다.** 같은 개발 주문 12개를 정상·오류 상태로 준비하고, 모델 두 종류에서 각각 FP16·Q8·Q4를 실행한다. 총 144회이며 기존 개인 실험 ZIP 없이 진행할 수 있다. 실험 브랜치는 `experiment/phase2-position-controls`다.
 
 ## 이전 FP16 파일럿 재현 자료
