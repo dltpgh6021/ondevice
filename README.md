@@ -1,6 +1,8 @@
 # Quantized Agent Stability
 
-**이 브랜치의 실습은 [SecondChance로 Qwen3 양자화 전후의 오류 회복 비교하기](secondchance_pilot/README.md)에서 시작하세요.** Qwen3-4B FP16 파일럿부터 실행하고 같은 사례에서 Q8·Q4와 비교합니다.
+**이 브랜치의 실습은 [SecondChance 2507 본실험 실행 가이드](secondchance_pilot/MAIN108.md)에서 시작하세요.** 기존 진단 6건을 가져오고 PA 51회, U 57회를 추가해 총 114건을 비교합니다.
+
+이전 기본 모델 실험은 [4B 파일럿 가이드](secondchance_pilot/README.md)에 있습니다.
 
 ## 이전 h3 실험
 
